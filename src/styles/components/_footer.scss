@@ -1,0 +1,148 @@
+.footer {
+  padding-top: 60px;
+  padding-bottom: 40px;
+		&__container {
+      display: flex;
+      flex-direction: column;
+      gap: 40px;
+      padding: 0 40px; 
+      @media(max-width:650px) {
+        padding: 0 20px;
+      }
+		}
+
+		&__info {
+		}
+
+		&__inner {
+      display: flex;
+      align-items: flex-start;
+      gap: 100px;
+      justify-content: space-between;
+		}
+
+		&__wrapper {
+		}
+
+    &__contacts {
+      margin-bottom: 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      a {
+        color: #FFFFFF;
+        font-size: 24px;
+        font-family: var(--font-ui);
+        line-height: 1.4;
+        display: block;
+      }
+    }
+
+		&__adress {
+      max-width: 325px;
+      color: #909194;
+      font-size: 16px;
+      font-family: var(--font-ui);
+      line-height: 1.4;
+      margin-bottom: 16px;
+		}
+
+		&__socials {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+		}
+
+		&__links {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+		}
+
+		&__bot {
+      padding-top: 20px;
+      position: relative;
+      display: flex;
+      align-items: center;
+      &::before {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 1px;
+        background-color: rgba($color: #fff, $alpha: 0.3);
+        content: "";
+      }
+		}
+
+		&__logo {
+		}
+}
+.col-hidden {
+}
+.footer-policy {
+  color: #909194;
+  font-size: 14px;
+  font-family: var(--font-ui);
+  line-height: 1.4;
+  transition: color .2s ease;
+  &:hover {
+    color: #fff;
+  }
+}
+
+.footer-documents {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+		&__wrapper {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+		}
+
+		&__head {
+      color: #909194;
+      font-size: 14px;
+      line-height: 1.4;
+		}
+
+		&__list {
+      display: flex;
+      flex-direction: column;
+      gap: 4;
+      li {}
+      a {
+        color: #EDEDED;
+        font-size: 16px;
+        line-height: 1.4;
+        font-weight: 500;
+        display: block;
+      }
+		}
+}
+.footer-policy-text {
+  text-align: end;
+}
+@media(max-width:1200px) {
+  .footer__info {
+    flex-direction: column;
+    gap: 40px;
+  }
+  .footer__inner {
+    width: 100%;
+    flex-direction: column;
+    gap: 40px;
+  }
+}
+@media(max-width:650px) {
+  .footer__bot {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+  }
+  .footer-policy-text {
+    width: 100%;
+    text-align: left;
+  }
+}

@@ -1,0 +1,80 @@
+<header class="header ">
+  <div class="header__container">
+    <nav class="header__menu menu">
+      <div class="menu__icon" role="button" tabindex="0" aria-label="Открыть меню" aria-expanded="false">
+        <span></span>
+        <span></span>
+      </div>
+      <div class="menu__body">
+        <ul class="menu__list">
+          <li class="menu__item">
+            <a data-goto=".category" href="#category" class="menu__link">
+              Каталог
+            </a>
+          </li>
+          <li class="menu__item">
+            <a data-goto=".quality" href="#quality" class="menu__link">
+              О бренде
+            </a>
+          </li>
+          <li class="menu__item">
+            <a data-goto=".sertificate" href="#sertificate" class="menu__link">
+              Сертификаты
+            </a>
+          </li>
+          <li class="menu__item">
+            <a data-goto=".reviews" href="#reviews" class="menu__link">
+              отзывы
+            </a>
+          </li>
+          <li class="menu__item">
+            <a data-goto=".contacts" href="#contacts" class="menu__link">
+              Контакты
+            </a>
+          </li>
+        </ul>
+        <div class="menu-info">
+          <div class="menu-info__wrapper">
+            <span class="menu-info__adress">
+              <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path fill-rule="evenodd" clip-rule="evenodd" d="M15.3953 2.61023C16.7196 2.13724 17.9984 3.41599 17.5254 4.74035L13.0975 17.1384C12.5525 18.6645 10.3706 18.5938 9.92543 17.0357L8.40866 11.727L3.09995 10.2102C1.54182 9.76502 1.47118 7.58312 2.99726 7.03809L15.3953 2.61023ZM11.528 16.5778L15.9558 4.1798L3.55782 8.60766L8.86653 10.1244C9.42021 10.2826 9.85301 10.7154 10.0112 11.2691L11.528 16.5778Z" fill="#608819"></path>
+              </svg>
+              г. Барнаул, ТРЦ «Арена»
+            </span>
+            <ul class="menu-info__list">
+              {{> social-icons prefix="menu"}}
+            </ul>
+          </div>
+          <a class="btn menu-panel__btn btn-reset btn-secondary" target="_blank" href="https://vk.com/im/convo/-232884008?entrypoint=community_page&tab=all" >
+            Напишите нам
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path fill-rule="evenodd" clip-rule="evenodd" d="M1.6665 4.16663C1.6665 2.78591 2.78579 1.66663 4.1665 1.66663H15.8332C17.2139 1.66663 18.3332 2.78591 18.3332 4.16663V12.9292C18.3332 14.0729 17.406 15 16.2624 15H15.8332V17.4328C15.8332 18.1315 15.0249 18.52 14.4793 18.0835L10.6249 15H4.1665C2.78579 15 1.6665 13.8807 1.6665 12.5V4.16663ZM4.1665 5.83329C4.1665 5.37306 4.5396 4.99996 4.99984 4.99996H13.3332C13.7934 4.99996 14.1665 5.37306 14.1665 5.83329C14.1665 6.29353 13.7934 6.66663 13.3332 6.66663H4.99984C4.5396 6.66663 4.1665 6.29353 4.1665 5.83329ZM4.1665 9.16663C4.1665 8.70639 4.5396 8.33329 4.99984 8.33329H9.99984C10.4601 8.33329 10.8332 8.70639 10.8332 9.16663C10.8332 9.62686 10.4601 9.99996 9.99984 9.99996H4.99984C4.5396 9.99996 4.1665 9.62686 4.1665 9.16663Z" fill="#608819"></path>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </nav>
+    <a class="header__logo" href="">
+      <img src="/public/img/logo.png" alt="" loading="eager" fetchpriority="high" decoding="async">
+    </a>
+    <div class="header___info">
+      <span class="header__adress">
+        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path fill-rule="evenodd" clip-rule="evenodd" d="M15.3953 2.61023C16.7196 2.13724 17.9984 3.41599 17.5254 4.74035L13.0975 17.1384C12.5525 18.6645 10.3706 18.5938 9.92543 17.0357L8.40866 11.727L3.09995 10.2102C1.54182 9.76502 1.47118 7.58312 2.99726 7.03809L15.3953 2.61023ZM11.528 16.5778L15.9558 4.1798L3.55782 8.60766L8.86653 10.1244C9.42021 10.2826 9.85301 10.7154 10.0112 11.2691L11.528 16.5778Z" fill="#608819"/>
+        </svg>
+        г. Барнаул, ТРЦ &laquo;Арена&raquo;
+      </span>
+      <a class="btn header__btn btn-reset btn-secondary" target="_blank" href="https://vk.com/im/convo/-232884008?entrypoint=community_page&tab=all">
+        Напишите нам
+        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path fill-rule="evenodd" clip-rule="evenodd" d="M1.6665 4.16663C1.6665 2.78591 2.78579 1.66663 4.1665 1.66663H15.8332C17.2139 1.66663 18.3332 2.78591 18.3332 4.16663V12.9292C18.3332 14.0729 17.406 15 16.2624 15H15.8332V17.4328C15.8332 18.1315 15.0249 18.52 14.4793 18.0835L10.6249 15H4.1665C2.78579 15 1.6665 13.8807 1.6665 12.5V4.16663ZM4.1665 5.83329C4.1665 5.37306 4.5396 4.99996 4.99984 4.99996H13.3332C13.7934 4.99996 14.1665 5.37306 14.1665 5.83329C14.1665 6.29353 13.7934 6.66663 13.3332 6.66663H4.99984C4.5396 6.66663 4.1665 6.29353 4.1665 5.83329ZM4.1665 9.16663C4.1665 8.70639 4.5396 8.33329 4.99984 8.33329H9.99984C10.4601 8.33329 10.8332 8.70639 10.8332 9.16663C10.8332 9.62686 10.4601 9.99996 9.99984 9.99996H4.99984C4.5396 9.99996 4.1665 9.62686 4.1665 9.16663Z" fill="#608819"/>
+        </svg>
+      </a>
+    </div>
+  </div>
+</header>
+<div class="menu-overlay">
+  <div class="menu__backdrop"></div>
+  <div class="menu__layer menu__layer--1"></div>
+  <div class="menu__layer menu__layer--2"></div>
+</div>

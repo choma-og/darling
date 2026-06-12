@@ -1,0 +1,234 @@
+.advantages {
+  padding-bottom: 220px;
+  padding-bottom: clamp(80px, -2.199rem + 17.72vw, 220px);
+		&__container {}
+		&__content {
+      position: relative;
+    }
+		&__img {
+      position: relative;
+      height: 0;
+      width: 100%;
+      padding-top: 60%;
+
+      picture {
+        position: absolute;
+        top: 0;
+        left: 0;
+        display: block;
+        width: 100%;
+        height: 100%;
+      }
+
+      img {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+    }
+    &__inner {
+      margin-bottom: 100px;
+      margin-bottom: clamp(60px, 1.693rem + 5.06vw, 100px);
+    }
+    &__title {
+      font-family: "ZTC";
+      font-size: 100px;
+      font-size: clamp(48px, 0.326rem + 6.58vw, 100px);
+      color: #243506;
+      max-width: 580px;
+      max-width: clamp(300px, 4.351rem + 35.44vw, 580px);
+      line-height: 80%;
+      text-align: right;
+    }
+}
+.pl {
+}
+.advatages {
+		&__item {
+      position: absolute;
+      padding: 4px;
+      background-color: #FFFFFF;
+      border-radius: 24px;
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      z-index: 2;
+      left: calc(var(--point-x, 50) * 1%);
+      top: calc(var(--point-y, 50) * 1%);
+      transform: translate(var(--shift-x, -50%), var(--shift-y, -50%));
+      min-width: 370px;
+      svg {
+        display: flex;
+            flex: 70px;
+      }
+      &--00 {
+        --point-x: 28;
+        --point-y: 12;
+        --shift-x: -50%;
+        --shift-y: -50%;
+      }
+      &--01 {
+        --point-x: 27;
+        --point-y: 39;
+        --shift-x: -90%;
+        --shift-y: -50%;
+
+      }
+      &--02 {
+        --point-x: 65;
+        --point-y: 1;
+        --shift-x: 0%;
+        --shift-y: -50%;
+        flex-direction: row-reverse;
+        & .advatages__info {
+          padding: 12px 26px 12px 0;
+          align-items: flex-start;
+        }
+      }
+      &--03 {
+        --point-x: 99;
+        --point-y: 66;
+        --shift-x: -100%;
+        --shift-y: -50%;
+          flex-direction: row-reverse;
+        & .advatages__info {
+          padding: 12px 26px 12px 0;
+          align-items: flex-start;
+        }
+      }
+      &--04 {
+        --point-x: 41;
+        --point-y: 99;
+        --shift-x: -50%;
+        --shift-y: -50%;
+        flex-direction: row-reverse;
+        & .advatages__info {
+          padding: 12px 26px 12px 0;
+          align-items: flex-start;
+        }
+      }
+    }
+		&__info {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      gap: 4px;
+      padding: 12px 0 12px 26px;
+    }
+		&__value {
+      color: #243506;
+      font-size: 16px;
+      font-weight: 600;
+      text-wrap: nowrap;
+    }
+		&__text {
+      font-size: 14px;
+      color: #6A705F;
+      line-height: 1.4;
+      text-wrap: nowrap;
+    }
+}
+
+@media (max-width: 1200px) {
+  .advantages {
+    &__content {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 12px;
+      padding: 0;
+    }
+
+    &__img {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+    }
+  }
+
+  .advatages__item svg {
+    flex: none;
+  }
+
+  .advatages {
+    &__item {
+      position: relative;
+      left: auto;
+      top: auto;
+      transform: none;
+      flex-direction: row-reverse;
+      min-width: auto;
+      width: 100%;
+      max-width: 90%;
+      z-index: 2;
+
+      &--00 {
+        order: 2;
+      }
+
+      &--01 {
+        order: 5;
+      }
+
+      &--02 {
+        order: 3;
+      }
+
+      &--03 {
+        order: 4;
+      }
+
+      &--04 {
+        order: 1;
+      }
+
+      &--02,
+      &--03,
+      &--04 {
+        flex-direction: row-reverse;
+
+        & .advatages__info {
+          align-items: flex-start;
+        }
+      }
+    }
+
+    &__info {
+      align-items: flex-start;
+      padding: 12px 20px 12px 0;
+      flex: 1;
+    }
+
+    &__value,
+    &__text {
+      text-wrap: wrap;
+      text-align: left;
+    }
+  }
+}
+
+@media (max-width: 650px) {
+  .advantages__img {
+    display: none;
+  }
+
+  .advatages__item {
+    max-width: 100%;
+  }
+  .advatages__info {
+    padding: 6px;
+  }
+  .advatages__text {
+    font-size: 12px;
+  }
+  .advantages__container {
+    padding: 0;
+  }
+  .advatages__value {
+    font-size: 15px;
+  }
+}

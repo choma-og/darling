@@ -1,0 +1,127 @@
+.banner {
+      padding-left: clamp(16px, -0.234rem + 3.04vw, 40px) !important;
+    padding-right: clamp(16px, -0.234rem + 3.04vw, 40px) !important;
+    background-color: #EEF3EF;
+
+    &.section {
+      padding-bottom: 0;
+    }
+
+		&__container {
+		}
+
+		&__wrapper {
+      align-items: stretch;
+		}
+
+		&__content {
+		}
+
+		&__img {
+      display: flex;
+      align-items: flex-end;
+      img {
+        display: block;
+        width: 100%;
+        height: auto; 
+      }
+		}
+
+		&__info {
+      max-width: 625px;
+      padding-bottom: 120px;
+		}
+
+		&__title {
+      color: #749760;
+      margin-bottom: 40px;
+      margin-bottom: clamp(24px, 0.677rem + 2.03vw, 40px);
+      font-family: "ZTC";
+      line-height: 98%;
+      font-size: 64px;
+      font-size: clamp(40px, 1.266rem + 3.04vw, 64px);
+      max-width: 440px;
+      @media(max-width:650px) {
+        max-width: none;
+      }
+		}
+
+		&__text {
+      display: flex;
+      flex-direction: column;
+      gap: 28px;
+      gap: clamp(20px, 0.839rem + 1.01vw, 28px);
+      margin-bottom: 48px;
+      margin-bottom: clamp(40px, 2.089rem + 1.01vw, 48px);
+		}
+
+		&__subtitle {
+      font-size: 20px;
+      font-size: clamp(14px, 0.794rem + 0.51vw, 20px);
+      color: #50614A;
+      font-weight: 500;
+      line-height: 1.4;
+		}
+
+		&__descr {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      p {
+        color: #50614A;
+        font-size: 16px;
+        font-size: clamp(12px, 0.544rem + 0.51vw, 16px);
+        line-height: 1.4;
+      }
+		}
+
+		&__head {
+      color: #50614A;
+      font-size: 20px;
+      font-size: clamp(16px, 0.794rem + 0.51vw, 20px);
+      font-weight: 500;
+      line-height: 1.4;
+		}
+
+		&__list {
+      counter-reset: banner-step;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+		}
+
+		&__item {
+      counter-increment: banner-step;
+      color: #50614A;
+      font-size: 16px;
+      font-size: clamp(12px, 0.772rem + 0.25vw, 16px);
+      line-height: 1.4;
+      position: relative;
+      padding-left: 28px;
+      &::after {
+        content: counter(banner-step) ".";
+        position: absolute;
+        left: 0;
+        top: 0;
+        font-weight: 600;
+        color: #749760;
+      }
+		}
+}
+
+@media(max-width:1200px) {
+  .banner__img {
+    display: none;
+  }
+  .banner__wrapper {
+    justify-content: center;
+    align-items: center;
+  }
+  .banner {
+    padding-left: 30px;
+    padding-right: 30px;
+  }
+  .banner__info {
+    padding-bottom: 80px;
+  }
+}

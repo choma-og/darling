@@ -1,0 +1,129 @@
+.catalog-item {
+
+		&__container {
+		}
+
+		&__inner {
+      margin-bottom: 80px;
+      margin-bottom: clamp(40px, 0.443rem + 5.06vw, 80px);
+		}
+
+    &__label {
+      display: block;
+      margin-bottom: 16px;
+      margin-bottom: clamp(8px, 0.089rem + 1.01vw, 16px);
+      font-size: 20px;
+      font-size: clamp(14px, 0.566rem + 0.76vw, 20px);
+      color: #608819;
+      line-height: 1.4;
+      @media (max-width:650px) {
+        max-width: 230px;
+      }
+    }
+
+		&__title {
+      font-family: "ZTC";
+      font-size: 64px;
+      font-size: clamp(32px, 0.354rem + 4.05vw, 64px);
+      line-height: 98%;
+      color: #243506;
+		}
+
+		&__content {
+      margin-bottom: 80px;
+      margin-bottom: clamp(40px, 0.443rem + 5.06vw, 80px);
+		}
+
+		&__list {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+
+      @media (max-width: 1024px) {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 8px;
+      }
+		}
+
+    &:not(.catalog-item--expanded) {
+      .catalog-item__item:nth-child(n + 4) {
+        display: none;
+      }
+
+      @media (max-width: 1024px) {
+        .catalog-item__item:nth-child(n + 3) {
+          display: none;
+        }
+      }
+    }
+
+		&__item {
+      display: flex;
+      flex-direction: column;
+      height: 100%;
+		}
+
+    &__more {
+      &[hidden] {
+        display: none;
+      }
+    }
+
+		&__img {
+      position: relative;
+      height: 0;
+      padding-top: 112%;
+      margin-bottom: 24px;
+      margin-bottom: clamp(16px, 0.589rem + 1.01vw, 24px);
+      img {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        border-radius: 300px 300px 0 0;
+      }
+		}
+
+		&__value {
+      display: block;
+      margin-bottom: 8px;
+      margin-bottom: clamp(4px, 0.044rem + 0.51vw, 8px);
+      color: #5D5445;
+      
+		}
+
+		&__info {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 16px;
+    margin-bottom: 24px;
+    @media (max-width:650px) {
+      flex-direction: column;
+      align-items: flex-start;
+      margin-bottom: 12px;
+    }
+		}
+
+		&__spec {
+      color: #30210A;
+      font-size: 24px;
+      font-size: clamp(16px, 0.589rem + 1.01vw, 24px);
+      font-family: var(--font-ui);
+      max-width: 330px;
+		}
+
+		&__price {
+      color: #30210A;
+      font-size: 24px;
+      font-size: clamp(16px, 0.589rem + 1.01vw, 24px);
+      font-family: var(--font-ui);
+      font-weight: 600;
+		}
+
+		&__link {
+      margin-top: auto;
+		}
+}

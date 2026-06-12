@@ -1,0 +1,27 @@
+// базовые подключения
+@import './fonts';
+@import './vars';
+@import './mixins';
+@import './settings';
+
+// компоненты страницы
+
+// подключения компонентов страницы (большие компоненты)
+@import './components/header';
+@import './components/hero';
+@import './components/bestseller';
+@import './components/advantages';
+@import './components/image';
+@import './components/category';
+@import './components/sertificate';
+@import './components/reviews';
+@import './components/edge';
+@import './components/skidka';
+@import './components/contacts';
+@import './components/questions';
+@import './components/quality';
+@import './components/banner';
+@import './components/catalog-item';
+@import './components/footer';
+
+// подключения компонентов страницы (маленькие компоненты)
